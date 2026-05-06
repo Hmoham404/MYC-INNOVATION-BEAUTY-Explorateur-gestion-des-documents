@@ -1,0 +1,6 @@
+---
+pid: 28552
+cwd: |
+  C:\Users\DELL
+---
+PS C:\Users\DELL>

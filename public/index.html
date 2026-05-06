@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Naoures — Explorateur de documents</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.2.1/css/flag-icons.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <img
+            alt="MYC INNOVATION BEAUTY"
+            src="data:image/png;base64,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"
+          />
+        </div>
+        <div class="brand-text">
+          <div class="brand-title" data-i18n="brand_title">MYC INNOVATION BEAUTY</div>
+          <div class="brand-subtitle" data-i18n="brand_subtitle">Explorateur & gestion des documents</div>
+        </div>
+      </div>
+
+      <div class="langbar" aria-label="Langues">
+        <button class="langbtn is-active" data-lang="fr" title="Français">
+          <span class="fi fi-fr"></span><span class="langcode">FR</span>
+        </button>
+        <button class="langbtn" data-lang="en" title="English">
+          <span class="fi fi-gb"></span><span class="langcode">EN</span>
+        </button>
+        <button class="langbtn" data-lang="ar" title="العربية">
+          <span class="fi fi-sa"></span><span class="langcode">AR</span>
+        </button>
+        <button class="langbtn" data-lang="zh" title="中文">
+          <span class="fi fi-cn"></span><span class="langcode">中文</span>
+        </button>
+        <button class="langbtn" data-lang="it" title="Italiano">
+          <span class="fi fi-it"></span><span class="langcode">IT</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="statusbar" id="statusBar" aria-live="polite">
+        <div class="status-left">
+          <span class="dot" id="statusDot" aria-hidden="true"></span>
+          <span id="statusText">—</span>
+        </div>
+        <div class="status-right">
+          <button class="ghost small" id="copyBaseBtn" type="button" title="Copier le chemin racine" data-i18n-title="copy_base">
+            <i class="fa-regular fa-copy"></i> <span data-i18n="base_btn">Base</span>
+          </button>
+          <button class="ghost small" id="pingBtn" type="button" title="Tester le serveur" data-i18n-title="ping">
+            <i class="fa-solid fa-signal"></i> <span data-i18n="ping_btn">Ping</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="kpis">
+        <div class="kpi">
+          <div class="kpi-label" data-i18n="kpi_files">Fichiers</div>
+          <div class="kpi-value" id="kpiFiles">—</div>
+          <div class="kpi-hint"><i class="fa-regular fa-file"></i> <span data-i18n="kpi_files_hint">Total fichiers</span></div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label" data-i18n="kpi_dirs">Dossiers</div>
+          <div class="kpi-value" id="kpiDirs">—</div>
+          <div class="kpi-hint"><i class="fa-regular fa-folder"></i> <span data-i18n="kpi_dirs_hint">Total dossiers</span></div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label" data-i18n="kpi_size">Taille totale</div>
+          <div class="kpi-value" id="kpiSize">—</div>
+          <div class="kpi-hint"><i class="fa-solid fa-database"></i> <span data-i18n="kpi_size_hint">Somme des tailles</span></div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label" data-i18n="kpi_scan">Dernière analyse</div>
+          <div class="kpi-value" id="kpiScan">—</div>
+          <div class="kpi-hint"><i class="fa-regular fa-clock"></i> /api/stats</div>
+        </div>
+      </section>
+
+      <section class="kpis kpis-compact" id="typeKpis" aria-label="Répartition par type">
+        <div class="kpi mini">
+          <div class="kpi-label">PDF</div>
+          <div class="kpi-value" id="kpiPdf">—</div>
+        </div>
+        <div class="kpi mini">
+          <div class="kpi-label">Word</div>
+          <div class="kpi-value" id="kpiWord">—</div>
+        </div>
+        <div class="kpi mini">
+          <div class="kpi-label">Excel</div>
+          <div class="kpi-value" id="kpiExcel">—</div>
+        </div>
+        <div class="kpi mini">
+          <div class="kpi-label">PPT</div>
+          <div class="kpi-value" id="kpiPpt">—</div>
+        </div>
+        <div class="kpi mini">
+          <div class="kpi-label">Images</div>
+          <div class="kpi-value" id="kpiImg">—</div>
+        </div>
+        <div class="kpi mini">
+          <div class="kpi-label">Texte</div>
+          <div class="kpi-value" id="kpiTxt">—</div>
+        </div>
+        <div class="kpi mini">
+          <div class="kpi-label">Autres</div>
+          <div class="kpi-value" id="kpiOther">—</div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-top">
+          <nav class="breadcrumb" id="breadcrumb" aria-label="Fil d'Ariane"></nav>
+
+          <div class="actions">
+            <div class="search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input id="searchInput" type="search" placeholder="Rechercher (temps réel)..." autocomplete="off" data-i18n-ph="search_ph" />
+              <button id="clearSearch" class="ghost" title="Effacer" data-i18n-title="clear"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <button id="refreshBtn" class="primary" type="button">
+              <i class="fa-solid fa-rotate"></i> <span data-i18n="refresh">Actualiser</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="filetable">
+            <thead>
+              <tr>
+                <th data-i18n="th_name">Nom</th>
+                <th data-i18n="th_type">Type</th>
+                <th class="num" data-i18n="th_size">Taille</th>
+                <th data-i18n="th_mtime">Modifié</th>
+                <th class="actions-col" data-i18n="th_actions">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="panel-footer">
+          <div class="muted" id="pathHint">—</div>
+          <div class="muted" id="countHint">—</div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="previewModal" aria-hidden="true" role="dialog" aria-label="Prévisualisation">
+      <div class="modal-backdrop" data-close="1"></div>
+      <div class="modal-card" role="document">
+        <div class="modal-head">
+          <div class="modal-title">
+            <i class="fa-regular fa-eye"></i>
+            <span id="modalTitle" data-i18n="preview">Prévisualisation</span>
+          </div>
+          <div class="modal-head-actions">
+            <a id="modalDownload" class="primary small" href="#" download>
+              <i class="fa-solid fa-download"></i> <span data-i18n="download">Télécharger</span>
+            </a>
+            <button class="ghost small" data-close="1" title="Fermer" data-i18n-title="close" type="button">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+
+    <!-- Preview helpers (client-side) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/docx-preview@0.2.7/dist/docx-preview.min.js" crossorigin="anonymous"></script>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+

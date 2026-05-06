@@ -1,0 +1,18 @@
+{
+  "name": "naoures-document-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web app to explore and manage documents under C:\\Users\\DELL\\Desktop\\Naoures",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "content-disposition": "^0.5.4",
+    "express": "^4.22.1",
+    "helmet": "^7.1.0",
+    "mime-types": "^2.1.35"
+  }
+}
